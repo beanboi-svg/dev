@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#F8F8F5">
     <title>Joey Summers — Exploring Technology</title>
     <meta name="title" content="Joey Summers — Exploring Technology">
     <meta name="description" content="Exploring what technology can do, and what I can do with it.">
@@ -55,9 +56,15 @@
         </h1>
     </main>
     <footer class="site-footer">
-        <button type="button" class="theme-toggle" aria-label="Toggle theme">
-            <span class="theme-toggle-indicator" aria-hidden="true"></span>
-            <span class="theme-toggle-label">Light</span>
+        <button type="button" class="theme-switcher" aria-label="Theme: system. Click to switch theme">
+            <span class="theme-switcher__inner">
+                <span class="theme-switcher__mark" aria-hidden="true"></span>
+                <span class="theme-switcher__labels" aria-hidden="true">
+                    <span class="theme-switcher__label" data-label="system">System</span>
+                    <span class="theme-switcher__label" data-label="light">Light</span>
+                    <span class="theme-switcher__label" data-label="dark">Dark</span>
+                </span>
+            </span>
         </button>
     </footer>
 </body>
